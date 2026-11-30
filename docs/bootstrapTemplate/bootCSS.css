@@ -1,3 +1,47 @@
-:root {
-    scrollbar-gutter: auto !important;
+
+/* Colors used on this site: black, white, grey, and splash green #2e6849 */
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-weight: lighter;
+    font-style: italic;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+a {
+    color: black;
+}
+
+.navBar {
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.splash {
+    border-bottom: 3px solid #d9d9d9;
+      color: #2e6849;
+}
+
+.colophon {
+    background-color: #d9d9d9;
+    border-top: 2px solid black;
+}
+
+.nav-link.active {
+    background-color: #d9d9d9;
 }
